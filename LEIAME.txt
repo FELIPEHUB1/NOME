@@ -1,0 +1,6 @@
+IMAGEM DE FUNDO DO LOBBY : assets/images/lobby_bg.png  (ou .jpg)
+IMAGEM DO ALOK           : assets/images/alok.png      (ou .jpg)
+MUSICA DO LOBBY          : assets/sounds/musica_lobby.ogg (ou .mp3)
+SOM DE CLIQUE            : assets/sounds/clique.ogg
+SOM DO START             : assets/sounds/start.ogg
+Se o arquivo nao existir, o jogo roda sem ele.
